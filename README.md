@@ -1,18 +1,113 @@
-# [ПОСМОТРЕТЬ ПО ССЫЛКЕ](https://polluushka.github.io/test-generator/)
+# Генератор тестов Т—Ж
 
-## React + Vite
+Веб-инструмент для простой сборки конфигураций тестов Т—Ж в формате JSON.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## О проекте
 
-Currently, two official plugins are available:
+Генератор тестов Т—Ж — это инструмент, позволяющий создавать и редактировать конфигурации тестов без необходимости вручную писать JSON.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+С его помощью можно добавлять вопросы, ответы и результаты, настраивать тип теста, форматировать текст и получать готовый JSON-конфиг для дальнейшего использования в админ-панели.
 
-## React Compiler
+**Доступ к генератору:** [polluushka.github.io/test-generator](https://polluushka.github.io/test-generator/)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Возможности
 
-## Expanding the ESLint configuration
+- Создание и редактирование вопросов.
+- Добавление ответов и результатов.
+- Поддержка трёх типов тестов:
+  - Квиз.
+  - Стратегия.
+  - Категории.
+- Поддержка текстовых ответов и ответов с изображениями.
+- Добавление заголовков, описаний и изображений к вопросам, ответам и результатам.
+- Добавление ссылок и нумерованных списков.
+- Автоматическая типографическая обработка текста.
+- Генерация JSON-конфигурации.
+- Копирование готового конфига.
+- Автоматическое сохранение введённых данных в Local Storage.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Пользовательская документация
+
+Подробная инструкция по работе с генератором находится в файле [USER_GUIDE.md](USER_GUIDE.md).
+
+В ней описаны все основные блоки интерфейса, процесс создания конфигурации и дополнительные возможности генератора.
+
+## Технологический стек
+
+- **React** — библиотека для построения пользовательского интерфейса.
+- **Vite** — инструмент сборки и локальный сервер разработки.
+
+## Локальный запуск
+
+### Требования
+
+Для работы с проектом понадобятся:
+
+- Node.js.
+- npm.
+
+### Установка
+
+1. Клонируйте репозиторий:
+
+```bash
+git clone https://github.com/polluushka/test-generator.git
+```
+
+2. Перейдите в директорию проекта:
+
+```bash
+cd test-generator
+```
+
+3. Установите зависимости:
+
+```bash
+npm install
+```
+
+4. Запустите локальный сервер разработки:
+
+```bash
+npm run dev
+```
+
+После запуска Vite выведет локальный адрес приложения в терминал.
+
+### Production-сборка
+
+Для создания production-сборки выполните:
+
+```bash
+npm run build
+```
+
+Результат сборки будет находиться в директории `dist/`.
+
+Для локального просмотра production-сборки используйте:
+
+```bash
+npm run preview
+```
+
+## Хранение данных
+
+Введённая информация автоматически сохраняется в Local Storage браузера.
+
+При повторном открытии страницы в том же браузере данные восстанавливаются.
+
+Для очистки всех полей используйте кнопку «Стереть все».
+
+**Обратите внимание:** данные хранятся локально в браузере. Они не синхронизируются между устройствами и могут быть потеряны при очистке данных сайта.
+
+## Размещение
+
+Проект размещён на GitHub Pages и доступен по адресу:
+
+https://polluushka.github.io/test-generator/
+
+Исходный код проекта находится в [GitHub-репозитории](https://github.com/polluushka/test-generator).
+
+## Лицензия
+
+Условия использования исходного кода определяются лицензией, указанной в репозитории.
